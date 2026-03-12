@@ -1,0 +1,10 @@
+# Welcome to My Course Website
+This site hosts course materials and resources.
+## Course Information
+- Instructor: 
+- Semester: Spring 2026
+## Resources
+- Syllabus
+- Lecture slides
+- Assignments
+- Project information
